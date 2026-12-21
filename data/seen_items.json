@@ -160,6 +160,7 @@
     "doi:10.55737/rl.v5i1.26181",
     "doi:10.5890/jeam.2026.12.002",
     "doi:10.62335/sinergi.v2i7.1506",
+    "doi:10.66408/bdt.2026.27068",
     "doi:10.71167/uaceg.2026.590216",
     "title:$\\text{dt}^2$: decision-targeted digital twins",
     "title:10. construction and unitarity of unipotent bimodules",
@@ -253,6 +254,7 @@
     "title:artificial intelligence literacy and sustainable development: an ethical governance and development goals framework",
     "title:artificial intelligence-based carotid plaque risk stratification in ultrasound: a large-scale multi-center retrospective and prospective study",
     "title:artitwinsplat: interactable digital twin reconstruction via gaussian splatting from rgb-d videos",
+    "title:as-is digital thermal twins of buildings: from thermal sensing to openbim models",
     "title:astropie-53: towards understanding failure modes of human pose estimation in space",
     "title:at the limit: autonomous vehicle drifting under generative policies",
     "title:authenticity: a multi-source provenance-aware knowledge graph and benchmark for 3d city models",
@@ -1454,6 +1456,7 @@
     "url:https://doi.org/10.55737/rl.v5i1.26181",
     "url:https://doi.org/10.5890/jeam.2026.12.002",
     "url:https://doi.org/10.62335/sinergi.v2i7.1506",
+    "url:https://doi.org/10.66408/bdt.2026.27068",
     "url:https://doi.org/10.71167/uaceg.2026.590216"
   ]
 }
